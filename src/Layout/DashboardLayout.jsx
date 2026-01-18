@@ -26,7 +26,7 @@ const DashboardLayout = () => {
         ></label>
         <div className="flex min-h-full flex-col items-start is-drawer-close:w-14 is-drawer-open:w-64 border-r border-gray-700">
           {/* profile */}
-          <div className="bg-secondary/20 w-full flex items-center gap-2 px-3 py-2">
+          <div className="bg-secondary/50 w-full flex items-center gap-2 px-3 py-2">
             <figure>
               <img
                 className="w-10 h-10 bg-white rounded-full border-2 border-primary"

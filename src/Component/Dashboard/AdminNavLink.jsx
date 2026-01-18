@@ -10,7 +10,7 @@ const AdminNavLink = ({ to, Icon, navName, end = false }) => {
         end={end}
           to={to}
           className={({ isActive }) =>
-            isActive ? `bg-primary/50 ${linkDefault}` : linkDefault
+            isActive ? `bg-primary/20 ${linkDefault}` : linkDefault
           }
           data-tip={navName}
         >

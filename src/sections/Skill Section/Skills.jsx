@@ -24,6 +24,8 @@ import {
   SiFramer,
   SiSwiper,
 } from "react-icons/si";
+import { RiNextjsFill } from "react-icons/ri";
+import { TbBrandNextjs } from "react-icons/tb";
 
 export default function Skills() {
   const [activeTab, setActiveTab] = useState("webdev");
@@ -57,7 +59,15 @@ export default function Skills() {
         name: "Firebase",
         icon: <SiFirebase className="text-[#FFCA28] w-10 h-10" />,
       },
-      { name: "JWT", icon: <img src="https://img.icons8.com/color/48/java-web-token.png" className="w-10 h-10" /> },
+      {
+        name: "NextJs",
+        icon: (
+          <img
+            src="https://img.icons8.com/fluency/48/nextjs.png"
+            className="w-10 h-10"
+          />
+        ),
+      },
     ],
     tools: [
       { name: "Git", icon: <FaGitAlt className="text-[#F05032] w-10 h-10" /> },
@@ -72,7 +82,12 @@ export default function Skills() {
       { name: "Vercel", icon: <SiVercel className="text-white w-10 h-10" /> },
       {
         name: "Surge",
-        icon: <img src="https://surge.sh/images/logos/svg/surge-logo.svg" className="w-10 h-10" />,
+        icon: (
+          <img
+            src="https://surge.sh/images/logos/svg/surge-logo.svg"
+            className="w-10 h-10"
+          />
+        ),
       },
       {
         name: "TanStack Query",
@@ -87,10 +102,23 @@ export default function Skills() {
         name: "Thunder Client",
         icon: <SiThunderstore className="text-[#a837ff] w-10 h-10" />,
       },
-      { name: "Figma", icon: <img src="https://img.icons8.com/color/48/figma--v1.png" className=" w-10 h-10" /> },
+      {
+        name: "Figma",
+        icon: (
+          <img
+            src="https://img.icons8.com/color/48/figma--v1.png"
+            className=" w-10 h-10"
+          />
+        ),
+      },
       {
         name: "VS Code",
-        icon: <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" className=" w-10 h-10" />,
+        icon: (
+          <img
+            src="https://img.icons8.com/color/48/visual-studio-code-2019.png"
+            className=" w-10 h-10"
+          />
+        ),
       },
       {
         name: "Postman",
@@ -103,6 +131,15 @@ export default function Skills() {
       {
         name: "Swiper",
         icon: <SiSwiper className="text-[#007aff] w-10 h-10" />,
+      },
+      {
+        name: "JWT",
+        icon: (
+          <img
+            src="https://img.icons8.com/color/48/java-web-token.png"
+            className="w-10 h-10"
+          />
+        ),
       },
     ],
   };
