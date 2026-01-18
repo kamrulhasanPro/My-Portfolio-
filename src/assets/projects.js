@@ -21,6 +21,7 @@ export const projectsData = [
       "Framer Motion",
     ],
     image: carRental,
+    images: [],
     liveLink: "https://car-rental-9358d.web.app",
     githubFrontend: "https://github.com/kamrulhasanPro/Car-Rental-Client",
     challenges: [
@@ -35,6 +36,7 @@ export const projectsData = [
       "Improve search with filters like price, model & seat capacity",
       "Integrate Google Maps API for pickup locations",
     ],
+    features: [],
   },
 
   {
@@ -59,6 +61,7 @@ export const projectsData = [
     ],
 
     image: toysland,
+    
     liveLink: "https://toysland-5cdae.web.app",
     githubFrontend: "https://github.com/kamrulhasanPro/ToysLand-Website",
 
@@ -77,6 +80,7 @@ export const projectsData = [
       "Add interactive animated toy preview",
       "Implement toy purchase system using Stripe",
     ],
+    features: [],
   },
   {
     id: 3,
@@ -93,6 +97,7 @@ export const projectsData = [
       "Vercel Hosting",
     ],
     image: blogify,
+    images: ['https://media.licdn.com/dms/image/v2/D4E22AQGE5cFRtvvU7w/feedshare-shrink_1280/B4EZrKd0BkHMAs-/0/1764333407647?e=1770249600&v=beta&t=6FYVRNmo8FFKQLa3CFDMGExytzyxrtSeNK4eI_ZPcPI'],
     liveLink: "https://blogify-lilac-two.vercel.app",
     githubFrontend: "https://github.com/kamrulhasanPro/Blogify",
     githubBackend: "https://github.com/yourname/threadmart-server",
@@ -108,5 +113,6 @@ export const projectsData = [
       "Add dark mode for better reading experience",
       "Enable blog search and tag filtering",
     ],
+    features: [],
   },
 ];
