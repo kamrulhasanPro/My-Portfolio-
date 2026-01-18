@@ -43,7 +43,7 @@ const ProjectCard = ({ project }) => {
         <p className="text-gray-300 text-sm line-clamp-2">{description}</p>
 
         {/* Tech Stack */}
-        <div className="flex flex-wrap items-center gap-2 grow">
+        <div className="flex flex-wrap items-center gap-2">
           {techStack.map((tech) => (
             <span
               key={tech}
@@ -54,6 +54,9 @@ const ProjectCard = ({ project }) => {
             </span>
           ))}
         </div>
+
+        {/* grow */}
+        <div className="grow" />
 
         {/* Action Buttons */}
         <div className="flex flex-wrap gap-3 pt-2">

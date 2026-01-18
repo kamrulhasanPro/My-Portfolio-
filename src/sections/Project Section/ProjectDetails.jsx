@@ -52,7 +52,7 @@ export default function ProjectDetails() {
         {/* Back */}
         <button
           onClick={() => navigate(-1)}
-          className="flex items-center gap-2 text-primary mb-5 font-semibold"
+          className="flex items-center gap-2 text-primary mb-5 font-semibold cursor-pointer"
         >
           <FaArrowLeft /> Back to Projects
         </button>

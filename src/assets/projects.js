@@ -1,46 +1,130 @@
 import carRental from "./projectImage/car-rental.png";
 import toysland from "./projectImage/toysland.png";
 import blogify from "./projectImage/blogify.png";
+import threadMart from "./projectImage/thread-mart.png"
 
 export const projectsData = [
   {
     id: 1,
-    title: "Car Rental Service Website",
+    title: "Thread Mart – Multi-Vendor Garments Marketplace",
     description:
-      "A feature-rich car rental platform offering vehicle booking, category-wise browsing, real-time availability checking, secure user login.",
+      "A role-based multi-vendor garments marketplace with dashboards, Stripe payments, and real-world e-commerce workflows.",
     deepIntro:
-      "This Car Rental Website is designed to provide a smooth and modern booking experience. It focuses on usability and performance while giving admins complete control over car listings, rental prices, and customer bookings. The website ensures a responsive UI, fast loading speed, and a clean booking flow to improve user experience.",
+      "Thread Mart is a full-stack MERN application designed to simulate a real-world multi-vendor garments marketplace. The platform connects buyers and garment managers through a centralized system where admins control users, products, and payments. It features role-based dashboards, Stripe payment integration, analytics with charts, rich text product descriptions, and a modern animated UI focused on scalability, security, and user experience.",
+
     techStack: [
       "React",
+      "React Router",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Framer Motion",
+      "@tanstack/react-query",
+      "Axios",
       "Node.js",
       "Express.js",
       "MongoDB",
+      "Firebase Authentication",
       "JWT",
-      "Firebase Auth",
-      "TailwindCSS",
+      "Stripe",
+      "Rich Text Editor",
+      "Chart.js",
+    ],
+
+    image: threadMart,
+    images: [],
+    liveLink: "https://thread-mart.web.app",
+    githubFrontend: "https://github.com/kamrulhasanPro/Thread-Mart",
+    githubBackend: "https://github.com/kamrulhasanPro/Thread-Mart-Backend",
+
+    features: [
+      "Role-based system with Admin, Manager, and Buyer dashboards",
+      "Multi-vendor marketplace with centralized management",
+      "Secure Stripe payment gateway with real-world checkout flow",
+      "Dashboard overview with charts and analytics for different roles",
+      "Product search, filtering, and sorting",
+      "Order management with role-specific visibility",
+      "Rich text editor for formatted product descriptions",
+      "Protected routes using Firebase Authentication and JWT",
+      "Newsletter subscription system",
+      "Contact form with email delivery",
+      "Responsive layout with smooth scrolling and Framer Motion animations",
+    ],
+
+    challenges: [
+      "Designing role-based access control across client and server",
+      "Implementing secure Stripe payment flow with order validation",
+      "Ensuring managers can access only their own products and orders",
+      "Synchronizing dashboard data and charts for different user roles",
+      "Maintaining UI performance while using animations and charts",
+    ],
+
+    improvements: [
+      "Add refund and payment dispute handling",
+      "Implement invoice generation after successful payment",
+      "Add email notifications for order and payment status",
+      "Introduce product reviews and ratings",
+      "Advanced admin analytics and sales reporting",
+    ],
+  },
+  {
+    id: 2,
+    title: "Car Rental – Full Stack MERN Platform",
+    description:
+      "A modern car rental platform with advanced filtering, booking system, dashboard analytics, and smooth animated UI.",
+    deepIntro:
+      "Car Rental is a full-stack MERN application designed to deliver a professional car booking experience. The platform allows users to browse, filter, sort, and book cars with real-time availability, while authenticated users can manage bookings and listings through a dedicated dashboard. The project focuses on performance, clean UI, smooth animations, and real-world features such as theme toggling, charts, newsletter subscription, and email-based contact system.",
+
+    techStack: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase",
+      "JWT",
+      "Axios",
+      "Swiper",
       "Framer Motion",
     ],
+
     image: carRental,
     images: [],
+
     liveLink: "https://car-rental-9358d.web.app",
     githubFrontend: "https://github.com/kamrulhasanPro/Car-Rental-Client",
+    githubBackend: "https://github.com/kamrulhasanPro/Car-Rental-Server",
+
+    features: [
+      "Car search by name with brand filtering",
+      "Sorting cars by price (Low–High, High–Low), newest and oldest",
+      "Secure car booking system with authentication",
+      "Dark and light theme toggle",
+      "Dashboard with overview charts and statistics",
+      "Separate dashboard layout for bookings and car management",
+      "Add, update, and delete car listings (protected routes)",
+      "User profile update functionality",
+      "Responsive UI with smooth scrolling and Framer Motion animations",
+      "Newsletter subscription system",
+      "Contact form with email delivery",
+    ],
+
     challenges: [
-      "Handling car availability logic dynamically",
-      "Securing booking system with JWT",
-      "Building an admin panel for car & booking management",
-      "Optimizing images for a faster UI experience",
+      "Implementing dynamic car availability and booking logic",
+      "Securing protected routes using Firebase Auth and JWT",
+      "Designing a scalable dashboard layout with charts",
+      "Managing global theme state (dark / light mode)",
+      "Ensuring smooth animations without affecting performance",
     ],
+
     improvements: [
-      "Add Stripe / SSLCOMMERZ payment system",
-      "Add real-time booking confirmation notifications",
-      "Improve search with filters like price, model & seat capacity",
-      "Integrate Google Maps API for pickup locations",
+      "Integrate payment gateway",
+      "Add admin role management",
+      "Implement booking confirmation emails",
     ],
-    features: [],
   },
 
   {
-    id: 2,
+    id: 3,
     title: "ToysLand - Kids Toys Application",
     description:
       "A modern and child-friendly toys application featuring three toy categories, secure authentication, responsive UI, and smooth browsing experience for children.",
@@ -61,7 +145,7 @@ export const projectsData = [
     ],
 
     image: toysland,
-    
+
     liveLink: "https://toysland-5cdae.web.app",
     githubFrontend: "https://github.com/kamrulhasanPro/ToysLand-Website",
 
@@ -83,7 +167,7 @@ export const projectsData = [
     features: [],
   },
   {
-    id: 3,
+    id: 4,
     title: "Blogify – Exploring Next.js Blog Website",
     description:
       "A fully SEO-optimized blog platform built with Next.js, featuring markdown support, dynamic routing, blog categories, code highlighting, and super-fast performance.",
@@ -97,10 +181,11 @@ export const projectsData = [
       "Vercel Hosting",
     ],
     image: blogify,
-    images: ['https://media.licdn.com/dms/image/v2/D4E22AQGE5cFRtvvU7w/feedshare-shrink_1280/B4EZrKd0BkHMAs-/0/1764333407647?e=1770249600&v=beta&t=6FYVRNmo8FFKQLa3CFDMGExytzyxrtSeNK4eI_ZPcPI'],
+    images: [
+      "https://media.licdn.com/dms/image/v2/D4E22AQGE5cFRtvvU7w/feedshare-shrink_1280/B4EZrKd0BkHMAs-/0/1764333407647?e=1770249600&v=beta&t=6FYVRNmo8FFKQLa3CFDMGExytzyxrtSeNK4eI_ZPcPI",
+    ],
     liveLink: "https://blogify-lilac-two.vercel.app",
     githubFrontend: "https://github.com/kamrulhasanPro/Blogify",
-    githubBackend: "https://github.com/yourname/threadmart-server",
     challenges: [
       "Implementing dynamic routing & static generation",
       "SEO optimization with metadata & OG tags",
