@@ -1,6 +1,6 @@
-import carRental from './projectImage/car-rental.png';
-import toysland from './projectImage/toysland.png';
-import blogify from './projectImage/blogify.png';
+import carRental from "./projectImage/car-rental.png";
+import toysland from "./projectImage/toysland.png";
+import blogify from "./projectImage/blogify.png";
 
 export const projectsData = [
   {
@@ -10,7 +10,7 @@ export const projectsData = [
       "A feature-rich car rental platform offering vehicle booking, category-wise browsing, real-time availability checking, secure user login.",
     deepIntro:
       "This Car Rental Website is designed to provide a smooth and modern booking experience. It focuses on usability and performance while giving admins complete control over car listings, rental prices, and customer bookings. The website ensures a responsive UI, fast loading speed, and a clean booking flow to improve user experience.",
-    tech: [
+    techStack: [
       "React",
       "Node.js",
       "Express.js",
@@ -22,7 +22,7 @@ export const projectsData = [
     ],
     image: carRental,
     liveLink: "https://car-rental-9358d.web.app",
-    githubClient: "https://github.com/kamrulhasanPro/Car-Rental-Client",
+    githubFrontend: "https://github.com/kamrulhasanPro/Car-Rental-Client",
     challenges: [
       "Handling car availability logic dynamically",
       "Securing booking system with JWT",
@@ -46,7 +46,7 @@ export const projectsData = [
     deepIntro:
       "ToysLand is a playful and interactive kids toys application designed for children to explore toys easily. It includes three main categories—Puzzle Games, Remote Control Cars, and Rocker Toys. The app is built with a clean, colorful UI, Firebase authentication, dynamic category filtering, and responsive layouts. This project reflects my ability to build modern kid-focused applications with secure login, clean UX, and real-time UI enhancements.",
 
-    tech: [
+    techStack: [
       "React",
       "Firebase",
       "React Router",
@@ -60,7 +60,7 @@ export const projectsData = [
 
     image: toysland,
     liveLink: "https://toysland-5cdae.web.app",
-    githubClient: "https://github.com/kamrulhasanPro/ToysLand-Website",
+    githubFrontend: "https://github.com/kamrulhasanPro/ToysLand-Website",
 
     challenges: [
       "Designing a kid-friendly and colorful UI",
@@ -85,10 +85,17 @@ export const projectsData = [
       "A fully SEO-optimized blog platform built with Next.js, featuring markdown support, dynamic routing, blog categories, code highlighting, and super-fast performance.",
     deepIntro:
       "Blogify is a modern developer-friendly blog system that focuses on speed, SEO, readability, and structured blog management. Using Next.js dynamic routes and pre-rendering, Blogify delivers extremely fast page performance. It is built as a long-term growth platform with clean UI and file-based markdown blogging.",
-    tech: ["Next.js", "React", "TailwindCSS", "NextAuth.js", "Vercel Hosting"],
+    techStack: [
+      "Next.js",
+      "React",
+      "TailwindCSS",
+      "NextAuth.js",
+      "Vercel Hosting",
+    ],
     image: blogify,
     liveLink: "https://blogify-lilac-two.vercel.app",
-    githubClient: "https://github.com/kamrulhasanPro/Blogify",
+    githubFrontend: "https://github.com/kamrulhasanPro/Blogify",
+    githubBackend: "https://github.com/yourname/threadmart-server",
     challenges: [
       "Implementing dynamic routing & static generation",
       "SEO optimization with metadata & OG tags",
