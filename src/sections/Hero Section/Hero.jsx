@@ -32,6 +32,7 @@ export default function Hero() {
                   "Frontend Developer",
                   "Web Developer",
                   "Full Stack Developer",
+                  "MERN Stack Developer"
                 ]}
                 loop={0}
                 cursor

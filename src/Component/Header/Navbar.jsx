@@ -48,7 +48,6 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 left-0 w-full z-50 bg-[#0B1C2C]/60 backdrop-blur-xl border-b border-white/10 shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        
         {/* Logo */}
         <figure>
           <img className="w-10 h-10" src="/logo.png" alt="logo" />
@@ -128,8 +127,10 @@ export default function Navbar() {
                   className="flex items-center gap-3 cursor-pointer"
                   onClick={() => setOpen(false)}
                 >
-                  {item.icon}
-                  <Link to={item.href}>{item.name}</Link>
+                  <a href={item.href} className="flex items-center gap-3">
+                {item.icon}
+                {item.name}
+              </a>
                 </motion.li>
               ))}
             </ul>
