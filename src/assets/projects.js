@@ -14,20 +14,16 @@ export const projectsData = [
 
     techStack: [
       "React",
-      "React Router",
       "Tailwind CSS",
-      "DaisyUI",
-      "Framer Motion",
-      "@tanstack/react-query",
+      "Tanstack",
       "Axios",
       "Node.js",
       "Express.js",
       "MongoDB",
-      "Firebase Authentication",
+      "Firebase",
       "JWT",
       "Stripe",
-      "Rich Text Editor",
-      "Chart.js",
+      "Tiptap",
     ],
 
     image: threadMart,
@@ -46,7 +42,6 @@ export const projectsData = [
       "Rich text editor for formatted product descriptions",
       "Protected routes using Firebase Authentication and JWT",
       "Newsletter subscription system",
-      "Contact form with email delivery",
       "Responsive layout with smooth scrolling and Framer Motion animations",
     ],
 
@@ -186,6 +181,7 @@ export const projectsData = [
     ],
     liveLink: "https://blogify-lilac-two.vercel.app",
     githubFrontend: "https://github.com/kamrulhasanPro/Blogify",
+    githubBackend: "https://github.com/kamrulhasanPro/Blogify-Backend",
     challenges: [
       "Implementing dynamic routing & static generation",
       "SEO optimization with metadata & OG tags",
