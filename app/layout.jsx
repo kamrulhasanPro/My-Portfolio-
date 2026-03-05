@@ -1,5 +1,6 @@
 import "./globals.css";
 
+// Next.js App Router root layout
 export const metadata = {
   title: "Kamrul Hasan Portfolio",
   description:
