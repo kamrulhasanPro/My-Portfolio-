@@ -28,32 +28,32 @@ const router = createBrowserRouter([
       },
     ],
   },
-  {
-    path: "/dashboard",
-    Component: DashboardLayout,
-    children: [
-      {
-        index: true,
-        Component: Overview,
-      },
-      {
-        path: "hero",
-        Component: HeroSection,
-      },
-      {
-        path: "about",
-        Component: AboutSection,
-      },
-      {
-        path: "project",
-        Component: ProjectSection,
-      },
-      {
-        path: "skill",
-        Component: SkillSection,
-      },
-    ],
-  },
+  // {
+  //   path: "/dashboard",
+  //   Component: DashboardLayout,
+  //   children: [
+  //     {
+  //       index: true,
+  //       Component: Overview,
+  //     },
+  //     {
+  //       path: "hero",
+  //       Component: HeroSection,
+  //     },
+  //     {
+  //       path: "about",
+  //       Component: AboutSection,
+  //     },
+  //     {
+  //       path: "project",
+  //       Component: ProjectSection,
+  //     },
+  //     {
+  //       path: "skill",
+  //       Component: SkillSection,
+  //     },
+  //   ],
+  // },
 ]);
 
 createRoot(document.getElementById("root")).render(

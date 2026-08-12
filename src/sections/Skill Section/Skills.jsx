@@ -23,6 +23,7 @@ import {
   SiGithub,
   SiFramer,
   SiSwiper,
+  SiRedux
 } from "react-icons/si";
 import { RiNextjsFill } from "react-icons/ri";
 import { TbBrandNextjs } from "react-icons/tb";
@@ -44,6 +45,15 @@ export default function Skills() {
       },
       { name: "React", icon: <FaReact className="text-[#61DBFB] w-10 h-10" /> },
       {
+        name: "NextJs",
+        icon: (
+          <img
+            src="https://img.icons8.com/fluency/48/nextjs.png"
+            className="w-10 h-10"
+          />
+        ),
+      },
+      {
         name: "Node.js",
         icon: <FaNodeJs className="text-[#68A063] w-10 h-10" />,
       },
@@ -58,15 +68,6 @@ export default function Skills() {
       {
         name: "Firebase",
         icon: <SiFirebase className="text-[#FFCA28] w-10 h-10" />,
-      },
-      {
-        name: "NextJs",
-        icon: (
-          <img
-            src="https://img.icons8.com/fluency/48/nextjs.png"
-            className="w-10 h-10"
-          />
-        ),
       },
     ],
     tools: [
@@ -140,6 +141,10 @@ export default function Skills() {
             className="w-10 h-10"
           />
         ),
+      },
+      {
+        name: "Redux",
+        icon: <SiRedux className="text-[#764abc] w-10 h-10" />,
       },
     ],
   };
