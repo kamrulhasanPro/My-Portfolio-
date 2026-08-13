@@ -60,7 +60,7 @@ export default function Experience() {
           className="text-4xl md:text-5xl font-bold text-primary relative inline-block mb-12"
         >
           Experience
-          <span className="absolute -bottom-3 left-0 w-28 h-1 bg-gradient-to-r from-primary to-[#2DD4BF] rounded-full"></span>
+          <span className="absolute -bottom-3 left-0 w-28 h-1 bg-linear-to-r from-primary to-[#2DD4BF] rounded-full"></span>
         </motion.h2>
         </div>
         {/* Compact spacing before card */}

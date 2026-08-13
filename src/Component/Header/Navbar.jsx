@@ -13,6 +13,7 @@ import {
 } from "react-icons/fa";
 
 import { Link } from "react-router";
+import { FaBriefcase } from "react-icons/fa6";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -41,6 +42,7 @@ export default function Navbar() {
     { name: "Home", href: "/#hero", icon: <FaHome /> },
     { name: "About", href: "/#about", icon: <FaUserAlt /> },
     { name: "Skills", href: "/#skills", icon: <FaTools /> },
+    { name: "Experience", href: "/#experience", icon: <FaBriefcase />},
     { name: "Projects", href: "/#projects", icon: <FaFolderOpen /> },
     { name: "Contact", href: "/#contact", icon: <FaEnvelopeOpenText /> },
   ];

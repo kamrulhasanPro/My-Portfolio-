@@ -1,7 +1,8 @@
 import carRental from "./projectImage/car-rental.png";
 import toysland from "./projectImage/toysland.png";
 import blogify from "./projectImage/blogify.png";
-import threadMart from "./projectImage/thread-mart.png"
+import threadMart from "./projectImage/thread-mart.png";
+// import buyBee from "./projectImage/buybee.png"
 
 export const projectsData = [
   {
@@ -117,9 +118,70 @@ export const projectsData = [
       "Implement booking confirmation emails",
     ],
   },
-
   {
     id: 3,
+    title: "BuyBee – Next.js E-commerce Frontend",
+    description:
+      "A modern e-commerce frontend built with Next.js App Router, featuring product browsing, authentication, cart and wishlist functionality, and a responsive user interface.",
+    deepIntro:
+      "BuyBee is a Next.js-based e-commerce frontend project focused on modern React and Next.js development patterns. The application allows users to browse products, search products dynamically, view detailed product pages, manage cart items and favorites, and authenticate using Google OAuth or email/password. The project uses Next.js App Router, server and client components, API routes, MongoDB, and React Context with useReducer for client-side cart and wishlist state management.",
+
+    techStack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "NextAuth",
+      "MongoDB",
+      "Mongoose",
+      "React Context",
+      "useReducer",
+    ],
+
+    // image: buyBee,
+    image: "https://res.cloudinary.com/dzalserrg/image/upload/Screenshot_2026-08-13_at_15-19-26_BuyBee_Home_etjits.png",
+
+    liveLink: "https://buy-bee-c46y.vercel.app",
+    githubFrontend: "https://github.com/kamrulhasanPro/BuyBee",
+
+    features: [
+      "Responsive e-commerce user interface",
+      "Product listing with dynamic product data",
+      "Product search functionality",
+      "Dynamic product details pages using Next.js App Router",
+      "Google OAuth authentication with NextAuth",
+      "Email and password authentication",
+      "User registration with MongoDB",
+      "Add and remove products from cart",
+      "Increase and decrease cart item quantity",
+      "Add and remove products from wishlist",
+      "Persistent cart and wishlist state using localStorage",
+      "Client-side state management using React Context and useReducer",
+      "Next.js API routes for product and user operations",
+      "Server and Client Component separation",
+      "Responsive UI using Tailwind CSS and Shadcn UI",
+    ],
+
+    challenges: [
+      "Implementing authentication with Google OAuth and credentials using NextAuth",
+      "Managing cart and wishlist state using React Context and useReducer",
+      "Persisting client-side cart and wishlist data with localStorage",
+      "Fetching and displaying dynamic product data through Next.js API routes",
+      "Working with Server and Client Components in the Next.js App Router",
+      "Connecting Next.js API routes with MongoDB using Mongoose",
+    ],
+
+    improvements: [
+      "Add a complete admin dashboard for product and user management",
+      "Implement real order creation and order management functionality",
+      "Integrate a real payment gateway and payment verification flow",
+      "Add protected routes and role-based access control",
+      "Improve authentication security with proper password hashing",
+    ],
+  },
+  {
+    id: 4,
     title: "ToysLand - Kids Toys Application",
     description:
       "A modern and child-friendly toys application featuring three toy categories, secure authentication, responsive UI, and smooth browsing experience for children.",
@@ -162,7 +224,7 @@ export const projectsData = [
     features: [],
   },
   {
-    id: 4,
+    id: 5,
     title: "Blogify – Exploring Next.js Blog Website",
     description:
       "A fully SEO-optimized blog platform built with Next.js, featuring markdown support, dynamic routing, blog categories, code highlighting, and super-fast performance.",
